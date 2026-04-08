@@ -1,0 +1,22 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: linear-gradient(to right, #a18cd1, #fbc2eb);
+}
+
+/* Heading style */
+h1 {
+    color: white;
+    margin-top: 50px;
+    animation: move 2s infinite alternate;
+}
+
+/* Animation */
+@keyframes move {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(15px);
+    }
+}
